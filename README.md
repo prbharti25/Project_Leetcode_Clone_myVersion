@@ -11,7 +11,6 @@ This repository contains the frontend and backend development of a personal Leet
 ```text
 backend_Leetcode/
 frontend_Leetcode/
-zip_codes/
 ```
 
 - **`backend_Leetcode`** contains the server-side application, API development, database integration, authentication, and backend progress by day.
@@ -51,7 +50,7 @@ Because this repository contains multiple daily versions, open the specific fron
 ```bash
 cd backend_Leetcode/<day-folder>
 npm install
-npm start
+nodemon src/index.js
 ```
 
 ### Frontend
